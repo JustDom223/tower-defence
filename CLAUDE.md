@@ -122,6 +122,7 @@ Key conventions worth knowing: tower upgrade paths use the keys `pathA` / `pathB
 
 ## Plan & reference docs
 
+- **`docs/PROJECT_STATE.md`** — current state (open review items, bug-report system, mobile UX, future shot-based-upgrades fork). A new chat should start at `ROADMAP.md`, then this file.
 - **`ROADMAP.md`** — replayability phases (R1–R6) with live status; start here for what's next.
 - **`SPEC_*.md`** — focused ticket docs for current work (e.g. `SPEC_pause-audio-bomb.md`). Tick items off as you complete them.
 - **`BUILD_PLAN.md`** — the original v1 build (phases 0–8, complete). Historical reference for how the foundation was laid.
